@@ -45,7 +45,7 @@ spec:
                   mountPath: /work
           containers:
             - name: upload
-              image: rclone/rclone:1.76.0
+              image: rclone/rclone:1.76.1
               command:
                 - sh
                 - -euc
