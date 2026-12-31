@@ -8,7 +8,7 @@ spec:
   chart:
     spec:
       chart: kube-prometheus-stack
-      version: "96.14.2"
+      version: "97.3.1"
 
       # If want to auto-apply minor revision updates.
       # version: "82.*"
